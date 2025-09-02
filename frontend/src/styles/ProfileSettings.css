@@ -1,0 +1,23 @@
+/* styles/ProfileSettings.css */
+.profile-settings {
+  padding: 2rem 0;
+}
+
+.password-input-group {
+  position: relative;
+}
+
+.password-toggle {
+  position: absolute;
+  right: 0;
+  top: 0;
+  height: 100%;
+  border-top-left-radius: 0;
+  border-bottom-left-radius: 0;
+  z-index: 5;
+}
+
+/* styles/ChangePassword.css */
+.change-password {
+  padding: 2rem 0;
+}

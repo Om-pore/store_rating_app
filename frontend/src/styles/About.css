@@ -1,0 +1,40 @@
+/* About.css */
+.about-container {
+  min-height: calc(100vh - 80px);
+}
+
+.card {
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.bg-primary {
+  background-color: #0d6efd !important;
+}
+
+.btn-primary {
+  background-color: #0d6efd;
+  border-color: #0d6efd;
+}
+
+.btn-primary:hover {
+  background-color: #0b5ed7;
+  border-color: #0a58ca;
+}
+
+.display-1 {
+  font-size: 5rem;
+}
+
+@media (max-width: 768px) {
+  .display-1 {
+    font-size: 3rem;
+  }
+  
+  .bg-light.p-5 {
+    padding: 2rem !important;
+  }
+}
